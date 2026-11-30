@@ -15,6 +15,9 @@ async def main():
     # await func1("Prathaaam")
     await asyncio.gather(func1("Krishna"),func1("Anis"))
 
+
+
+
 asyncio.run(main())
     
     
